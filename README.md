@@ -394,17 +394,6 @@ cd PhonePe-Power-BI-Dashboard
 2. Click the **Payment Status** buttons (Failed / Pending / Successful) to filter every visual.
 3. Click any bar, donut slice or user to cross-highlight the rest of the report.
 
----
-
-## 🔮 Future Improvements
-
-- [ ] Add state-wise and city-wise geographic analysis with a map visual
-- [ ] Add a failure-reason breakdown for failed and pending transactions
-- [ ] Add drill-through pages for individual users and services
-- [ ] Publish to Power BI Service and embed a live link
-- [ ] Add forecasting for transaction value
-
----
 
 ## 👤 Author
 
