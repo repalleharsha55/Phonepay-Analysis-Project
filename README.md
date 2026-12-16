@@ -5,6 +5,7 @@
 ![Dashboard - Light Theme](images/dashboard-light.png)
 
 ---
+<img width="834" height="469" alt="Screenshot 2026-12-16 173716" src="https://github.com/user-attachments/assets/b609b229-f746-41ad-8b38-aa592346dc6b" />
 
 ## Table of Contents
 - [Project Overview](#project-overview)
