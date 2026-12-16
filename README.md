@@ -2,12 +2,12 @@
 
 > **Payment insights, powering Bharat.** An interactive Power BI dashboard that analyses PhonePe digital payment transactions across time, services, user age groups and usage patterns.
 
-Dashboards(  
+  
 <img width="826" height="457" alt="image" src="https://github.com/user-attachments/assets/8ee2ecf2-b60e-4232-b996-737e3b1ae95e" />
      <img width="714" height="411" alt="Screenshot 2026-12-16 173806" src="https://github.com/user-attachments/assets/78da8540-6d92-45bb-8ffb-52b2c0ccf213" />
             <img width="621" height="383" alt="Screenshot 2026-12-16 173823" src="https://github.com/user-attachments/assets/7e3fb8a7-d2f9-4121-9a38-938288e4a74c" />
 
-  )
+  
 
 ---
 ## Table of Contents
