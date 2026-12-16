@@ -240,21 +240,6 @@ pie showData title Weekday vs Weekend Transactions (%)
     "Weekends" : 28.4
 ```
 
----
-
-## 🗂 Dataset
-
-| Property | Details |
-|---|---|
-| 📦 **Source** | `<add dataset source / Kaggle link / how it was collected>` |
-| 🗓 **Period covered** | `<e.g. Jan 2024 to Dec 2024>` |
-| 🧾 **Records** | About 300K transactions |
-| 🏷 **Main fields** | Transaction ID, user, date/month, service type, amount, payment status, age group `<edit to match your data>` |
-
-> ℹ️ **Note:** User names in the dashboard are sample or synthetic data used for demonstration.
-
----
-
 ## 🧰 Tools and Technologies
 
 <div align="center">
@@ -425,7 +410,7 @@ cd PhonePe-Power-BI-Dashboard
 
 <div align="center">
 
-**`<Your Name>`**
+**`<https://github.com/repalleharsha55r >`**
 
 <a href="https://github.com/<your-username>"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="https://www.linkedin.com/in/<your-profile>"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
